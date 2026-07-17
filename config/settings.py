@@ -44,6 +44,8 @@ DJANGO_APPS = [
 
 LOCAL_APPS = [
     "pages.apps.PagesConfig",
+    "chefs.apps.ChefsConfig",
+    "listings.apps.ListingsConfig",
 ]
 
 THIRD_PARTY_APPS = []
@@ -85,8 +87,12 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'erb10',
+        'USER': 'postgres',
+        'PASSWORD' : '20260304',
+        'HOST' : 'localhost',
+        'PORT' : '5432',
     }
 }
 
